@@ -1,0 +1,12 @@
+{
+	"info": {
+		"id": "en.asura-scans",
+		"name": "Asura Scans",
+		"version": 1,
+		"url": "https://asurascans.com/",
+		"contentRating": 0,
+		"languages": [
+			"en"
+		]
+	}
+}
